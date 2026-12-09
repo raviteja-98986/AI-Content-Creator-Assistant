@@ -1,0 +1,54 @@
+.venv/Lib
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+.venv/
+venv/
+env/
+activate/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution and build
+build/
+dist/
+*.egg-info/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE and editor
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Generated files
+generated_images/
+temp/
+tmp/
+
+# Local databases
+*.db
+*.sqlite3
+
+# LangSmith
+.langsmith/
